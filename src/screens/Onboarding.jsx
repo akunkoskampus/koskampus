@@ -32,7 +32,7 @@ export default function Onboarding() {
   return (
     <div className="onboard">
       <div className="row" style={{ justifyContent: 'space-between' }}>
-        <div className="brand"><span className="brand-mark">K</span> KOS<em>KAMPUS</em></div>
+        <div className="brand"><img src="/icon.png" alt="KOSKAMPUS" style={{ height: 80, objectFit: 'contain' }} /></div>
         {!last && <button className="small bold muted" onClick={() => setOnboarded(true)}>Lewati</button>}
       </div>
       <div className="onboard-art">

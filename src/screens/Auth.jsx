@@ -66,7 +66,7 @@ export default function Auth() {
     <div className="auth-wrap">
       <div className="auth-card">
         <div className="row" style={{ justifyContent: 'space-between' }}>
-          <div className="brand"><span className="brand-mark">K</span> KOS<em>KAMPUS</em></div>
+          <div className="brand"><img src="/icon.png" alt="KOSKAMPUS" style={{ height: 80, objectFit: 'contain' }} /></div>
           {canGoBack && <button className="icon-btn" onClick={goBack} aria-label="Kembali"><ArrowLeft size={18} /></button>}
         </div>
         <h1 style={{ fontSize: 23, fontWeight: 800, letterSpacing: '-.7px', marginTop: 24 }}>

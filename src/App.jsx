@@ -114,7 +114,7 @@ function Shell() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <button className="brand" onClick={() => switchTab(roleHome(role))}><span className="brand-mark">K</span> KOS<em>KAMPUS</em></button>
+        <button className="brand" onClick={() => switchTab(roleHome(role))}><img src="/icon.png" alt="KOSKAMPUS" style={{ height: 80, objectFit: 'contain' }} /></button>
         {sideFor(role).map((t) => {
           const Icon = t.icon
           const active = route.name === t.name
@@ -139,7 +139,7 @@ function Shell() {
 
       <div className="main-wrap">
         <header className="topbar">
-          <button className="brand" onClick={() => switchTab(roleHome(role))}><span className="brand-mark">K</span> KOS<em>KAMPUS</em></button>
+          <button className="brand" onClick={() => switchTab(roleHome(role))}><img src="/icon.png" alt="KOSKAMPUS" style={{ height: 72, objectFit: 'contain' }} /></button>
           <div className="grow" />
           <button className="chip soft" onClick={() => navigate('explore', { city: 'Bojonegoro Kota' })} style={{ fontSize: 11 }}>
             <MapPin size={12} /> Indonesia
